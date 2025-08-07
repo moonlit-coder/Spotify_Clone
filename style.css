@@ -1,0 +1,107 @@
+@import url('https://fonts.googleapis.com/css2?family=Ubuntu&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Varela+Round&display=swap');
+
+body {
+    background: linear-gradient(135deg, #1db954, #121212);
+    font-family: 'Varela Round', sans-serif;
+    margin: 0;
+}
+
+.spotify-nav ul {
+    display: flex;
+    align-items: center;
+    list-style: none;
+    background-color: black;
+    color: white;
+    padding: 0;
+    margin: 0;
+    height: 65px;
+}
+
+.spotify-nav ul li {
+    padding: 0 15px;
+}
+
+.spotify-brand {
+    display: flex;
+    align-items: center;
+    font-size: 1.5rem;
+}
+
+.spotify-brand img {
+    width: 40px;
+    margin-right: 10px;
+}
+
+.spotify-container {
+    padding: 20px;
+    text-align: center;
+}
+
+.spotify-categories {
+    margin-bottom: 20px;
+}
+
+.spotify-category-btn {
+    margin: 5px;
+    padding: 10px 20px;
+    background: black;
+    color: white;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+.spotify-category-btn:hover {
+    background: gray;
+}
+
+.spotify-songCategory {
+    display: none;
+}
+
+.spotify-songCategory.active {
+    display: block;
+}
+
+.spotify-songItem {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: white;
+    margin: 10px 0;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.spotify-songItem img {
+    width: 50px;
+    border-radius: 10px;
+}
+
+.spotify-bottom {
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    background: black;
+    color: white;
+    text-align: center;
+    padding: 10px 0;
+}
+
+.spotify-icons i {
+    margin: 0 10px;
+    cursor: pointer;
+}
+
+#spotify-myProgressBar {
+    width: 80%;
+    margin: 10px auto;
+}
+
+@media (max-width: 768px) {
+    .spotify-songItem {
+        flex-direction: column;
+        text-align: center;
+    }
+}

@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spotify Registration Form</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #121212;
+            color: #ffffff;
+            margin: 0;
+            padding: 0;
+        }
+        .container {
+            max-width: 400px;
+            margin: 50px auto;
+            background: #1db954;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+            padding: 20px 30px;
+        }
+        .title {
+            text-align: center;
+            font-size: 24px;
+            font-weight: bold;
+            margin-bottom: 20px;
+        }
+        .input-box {
+            margin-bottom: 15px;
+        }
+        .input-box span {
+            display: block;
+            font-size: 14px;
+            margin-bottom: 5px;
+            color: #000000;
+        }
+        .input-box input {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            font-size: 14px;
+        }
+        .input-box input:focus {
+            outline: none;
+            border-color: #1aa34a;
+        }
+        .gender-title {
+            margin-bottom: 10px;
+            font-size: 14px;
+            color: #000000;
+        }
+        .category {
+            display: flex;
+            justify-content: space-between;
+        }
+        .category label {
+            display: flex;
+            align-items: center;
+            cursor: pointer;
+        }
+        .category input {
+            display: none;
+        }
+        .category .dot {
+            height: 15px;
+            width: 15px;
+            border-radius: 50%;
+            border: 2px solid #000;
+            margin-right: 8px;
+            background-color: transparent;
+            transition: background-color 0.3s;
+        }
+        .category input:checked + .dot {
+            background-color: #000;
+        }
+        .button {
+            text-align: center;
+            margin-top: 20px;
+        }
+        .button button {
+            background-color: #000000;
+            color: #ffffff;
+            padding: 10px 20px;
+            font-size: 16px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+        .button button:hover {
+            background-color: #333333;
+        }
+    </style>
+    
+</head>
+<body>
+    <div class="container">
+        <div class="title">Spotify Registration Form</div>
+        <form id="registrationForm">
+            <div class="user-details">
+                <div class="input-box">
+                    <span>Full Name</span>
+                    <input type="text" id="fullName" placeholder="Enter your full name" required>
+                </div>
+                <div class="input-box">
+                    <span>Email</span>
+                    <input type="email" id="email" placeholder="Enter your email address" required>
+                </div>
+                <div class="input-box">
+                    <span>Phone Number</span>
+                    <input type="tel" id="phone" placeholder="Enter your phone number" required>
+                </div>
+                <div class="input-box">
+                    <span>Password</span>
+                    <input type="password" id="password" placeholder="Create a password" required>
+                </div>
+                
+                <div class="gender-details">
+                    <span class="gender-title">Gender</span>
+                    <div class="category">
+                        <label>
+                            <input type="radio" name="gender" id="male" value="Male" required>
+                            <span class="dot"></span>
+                            <span>Male</span>
+                        </label>
+                        <label>
+                            <input type="radio" name="gender" id="female" value="Female" required>
+                            <span class="dot"></span>
+                            <span>Female</span>
+                        </label>
+                        <label>
+                            <input type="radio" name="gender" id="other" value="Prefer not to say" required>
+                            <span class="dot"></span>
+                            <span>Prefer not to say</span>
+                        </label>
+                    </div>
+                </div>
+                <div class="button">
+                    <button type="submit">Register</button>
+                </div>
+            </div>
+        </form>
+    </div>
+    
+    <script>
+        document.getElementById('registrationForm').addEventListener('submit', function(event) {
+            event.preventDefault();
+            window.location.href = "/Spotify_Clone/index.html"; 
+
+        });
+    </script>
+</body>
+</html>
